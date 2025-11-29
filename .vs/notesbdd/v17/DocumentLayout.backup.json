@@ -1,0 +1,108 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\anaya lap\\source\\repos\\notesbdd\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{326EBE8F-DE1A-43D8-90F3-2543A88B1295}|notesbdd\\notesbdd.csproj|c:\\users\\anaya lap\\source\\repos\\notesbdd\\notesbdd\\mongoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{326EBE8F-DE1A-43D8-90F3-2543A88B1295}|notesbdd\\notesbdd.csproj|solutionrelative:notesbdd\\mongoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{326EBE8F-DE1A-43D8-90F3-2543A88B1295}|notesbdd\\notesbdd.csproj|C:\\Users\\anaya lap\\source\\repos\\notesbdd\\notesbdd\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{326EBE8F-DE1A-43D8-90F3-2543A88B1295}|notesbdd\\notesbdd.csproj|solutionrelative:notesbdd\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{326EBE8F-DE1A-43D8-90F3-2543A88B1295}|notesbdd\\notesbdd.csproj|c:\\users\\anaya lap\\source\\repos\\notesbdd\\notesbdd\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{326EBE8F-DE1A-43D8-90F3-2543A88B1295}|notesbdd\\notesbdd.csproj|solutionrelative:notesbdd\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{326EBE8F-DE1A-43D8-90F3-2543A88B1295}|notesbdd\\notesbdd.csproj|c:\\users\\anaya lap\\source\\repos\\notesbdd\\notesbdd\\nota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{326EBE8F-DE1A-43D8-90F3-2543A88B1295}|notesbdd\\notesbdd.csproj|solutionrelative:notesbdd\\nota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{326EBE8F-DE1A-43D8-90F3-2543A88B1295}|notesbdd\\notesbdd.csproj|c:\\users\\anaya lap\\source\\repos\\notesbdd\\notesbdd\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{326EBE8F-DE1A-43D8-90F3-2543A88B1295}|notesbdd\\notesbdd.csproj|solutionrelative:notesbdd\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\anaya lap\\source\\repos\\notesbdd\\notesbdd\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "notesbdd\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\anaya lap\\source\\repos\\notesbdd\\notesbdd\\Form1.Designer.cs",
+              "RelativeToolTip": "notesbdd\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T02:06:56.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MongoService.cs",
+              "DocumentMoniker": "C:\\Users\\anaya lap\\source\\repos\\notesbdd\\notesbdd\\MongoService.cs",
+              "RelativeDocumentMoniker": "notesbdd\\MongoService.cs",
+              "ToolTip": "C:\\Users\\anaya lap\\source\\repos\\notesbdd\\notesbdd\\MongoService.cs",
+              "RelativeToolTip": "notesbdd\\MongoService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAApwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T01:55:31.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Nota.cs",
+              "DocumentMoniker": "C:\\Users\\anaya lap\\source\\repos\\notesbdd\\notesbdd\\Nota.cs",
+              "RelativeDocumentMoniker": "notesbdd\\Nota.cs",
+              "ToolTip": "C:\\Users\\anaya lap\\source\\repos\\notesbdd\\notesbdd\\Nota.cs",
+              "RelativeToolTip": "notesbdd\\Nota.cs",
+              "ViewState": "AgIAAAsAAACglpmZmZkdwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T01:54:37.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\anaya lap\\source\\repos\\notesbdd\\notesbdd\\Form1.cs",
+              "RelativeDocumentMoniker": "notesbdd\\Form1.cs",
+              "ToolTip": "C:\\Users\\anaya lap\\source\\repos\\notesbdd\\notesbdd\\Form1.cs",
+              "RelativeToolTip": "notesbdd\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T01:35:57.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\anaya lap\\source\\repos\\notesbdd\\notesbdd\\Form1.cs",
+              "RelativeDocumentMoniker": "notesbdd\\Form1.cs",
+              "ToolTip": "C:\\Users\\anaya lap\\source\\repos\\notesbdd\\notesbdd\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "notesbdd\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T01:28:48.665Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
